@@ -2,7 +2,7 @@ import { Client, GatewayIntentBits } from "discord.js";
 import fetch from "node-fetch";
 
 const BOT_TOKEN = process.env.BOT_TOKEN;
-const AUTH_SERVER = "https://skillful-achievement-production-f080.up.railway.app";
+const AUTH_SERVER = "https://robloxpathlol-production.up.railway.app";
 const SECRET_KEY = "DQOWHDIUQWHIQUWHDWQIUDHQWIUDHQWHDQWIUFHQIFQ";
 const ADMIN_ROLE_ID = "1461424207932948728";
 
